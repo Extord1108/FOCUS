@@ -4,7 +4,7 @@
 
 ## Overview
 
-FOCUS is a foundation model for intraoperative frozen-section pathology of the central nervous system (CNS).
+FOCUS is a pathology foundation model for intraoperative frozen-section pathology of the central nervous system (CNS).
 
 <p align="center">
   <img src="assets/overview.png" alt="FOCUS overview" width="100%">
@@ -121,7 +121,7 @@ The notebooks use synthetic inputs and randomly initialized demonstration models
 | Notebook | Contents |
 | --- | --- |
 | [01 — Feature extraction](tutorials/01_feature_extraction.ipynb) | Extract patch-level embeddings from example image patches. |
-| [02 — MIL training](tutorials/02_mil_training.ipynb) | Train, save, reload, and apply DSMIL. |
+| [02 — MIL training](tutorials/02_mil_training.ipynb) | Train, save, reload, and apply MIL aggregator. |
 | [03 — Hierarchical inference](tutorials/03_hierarchical_inference.ipynb) | Inspect the hierarchy and run the available routing implementations. |
 
 ## Citation
@@ -138,4 +138,4 @@ The notebooks use synthetic inputs and randomly initialized demonstration models
 
 ## Acknowledgements
 
-This work builds on [TRIDENT](https://github.com/mahmoodlab/TRIDENT), [DINOv2](https://github.com/facebookresearch/dinov2), and H-Optimus-1(https://huggingface.co/bioptimus/H-optimus-1).
+We gratefully acknowledge the contributions of the following projects: [TRIDENT](https://github.com/mahmoodlab/TRIDENT), [DINOv2](https://github.com/facebookresearch/dinov2), and [H-Optimus-1](https://huggingface.co/bioptimus/H-optimus-1).
