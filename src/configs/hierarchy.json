@@ -1,0 +1,17 @@
+{
+  "entry_mode": "full",
+  "strategy": "path_probability",
+  "thresholds": {},
+  "checkpoints": {
+    "model1": "../weights/node_01.pt",
+    "model2": "../weights/node_02.pt",
+    "model3": "../weights/node_03.pt",
+    "model4": "../weights/node_04.pt",
+    "model5": "../weights/node_05.pt",
+    "model6": "../weights/node_06.pt",
+    "model7": "../weights/node_07.pt",
+    "model8": "../weights/node_08.pt",
+    "model9": "../weights/node_09.pt",
+    "model10": "../weights/node_10.pt"
+  }
+}
